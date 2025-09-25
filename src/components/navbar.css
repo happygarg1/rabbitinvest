@@ -1,0 +1,12 @@
+.nav{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #e5e7eb;background:#fff;position:sticky;top:0;z-index:10}
+.nav a{margin-right:12px;text-decoration:none;color:#111827}
+.brand{font-weight:700;margin-right:16px}
+.nav-right{display:flex;gap:8px;align-items:center}
+.logout{padding:6px 10px;border:1px solid #d1d5db;background:#f9fafb;border-radius:6px;cursor:pointer}
+.email{font-size:14px;color:#374151}
+@media (prefers-color-scheme: dark){
+  .nav{background:#111827;border-bottom-color:#374151}
+  .nav a{color:#e5e7eb}
+  .logout{background:#1f2937;border-color:#374151;color:#e5e7eb}
+  .email{color:#e5e7eb}
+}
